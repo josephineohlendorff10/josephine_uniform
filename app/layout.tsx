@@ -1,4 +1,5 @@
 import { UniformContext } from '@uniformdev/canvas-next-rsc';
+import { UniformClientContext } from './uniform/clientContext';
 
 export default function RootLayout({
   children,
@@ -8,7 +9,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        <UniformContext>
+        <UniformContext clientContextComponent={UniformClientContext}>
           {children}
         </UniformContext>
       </body>

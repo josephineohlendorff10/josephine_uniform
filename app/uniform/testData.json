@@ -1,0 +1,16 @@
+{
+    "UniformResponses": {
+        "SubscriberId": "Text",
+        "CustomerName": "Text",
+        "NoUsageBanner": true,
+        "ShipmentUndeliverableBanner": false,
+        "InstallationIssueBanner": false,
+        "pickUpAddress": {
+            "street1": "Text",
+            "city": " Text ",
+            "countryCode": " Text",
+            "country": " Text",
+            "postCode": " Text"
+        }
+    }
+}

@@ -4,12 +4,15 @@ PageParameters,
    UniformComposition,
  } from "@uniformdev/canvas-next-rsc";
  import { resolveComponent } from "../../components";
-
- // Uncomment to statically render routes at build time
- // export { generateStaticParams } from '@uniformdev/canvas-next-rsc';
+ import { injectQuirks } from "../uniform/quirks";
 
  export default async function Home(props: PageParameters) {
    const route = await retrieveRoute(props);
+
+     await injectQuirks();
+
+    
+
    return (
      <UniformComposition
        {...props}
